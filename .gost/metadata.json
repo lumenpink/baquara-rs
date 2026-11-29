@@ -1,0 +1,13 @@
+{
+  "abstract": "Projeto baquara-rs governado conforme a norma técnica GOST v3.0.",
+  "schema_version": 1,
+  "site_type": "binary",
+  "slug": "baquara-rs",
+  "summary": "Módulo baquara-rs do ecossistema Gosplan",
+  "tagline": "Repositório baquara-rs",
+  "tags": [
+    "gost",
+    "tulipa"
+  ],
+  "title": "baquara-rs"
+}
